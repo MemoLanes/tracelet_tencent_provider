@@ -1,0 +1,20 @@
+name: tracelet_tencent_provider
+description: Tencent location provider for Tracelet on Android, with native startup registration and background-safe configuration.
+version: 0.1.0
+repository: https://github.com/MemoLanes/tracelet_tencent_provider
+environment:
+  sdk: '>=3.10.3 <4.0.0'
+  flutter: '>=3.22.0'
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.memolanes.tracelet_tencent_provider
+        pluginClass: TraceletTencentProviderPlugin
