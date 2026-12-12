@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+
+    <application>
+        <!-- Tracelet's Flutter startup provider currently uses initOrder=100.
+             Install only the provider here; initialize Tencent only when a configured client requests a location. -->
+        <provider
+            android:name="com.memolanes.tracelet_tencent_provider.TencentStartupProvider"
+            android:authorities="${applicationId}.tracelet-tencent-provider-startup"
+            android:exported="false"
+            android:initOrder="200" />
+    </application>
+</manifest>
